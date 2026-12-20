@@ -1724,16 +1724,16 @@
     });
 
     const message =
-      'Hello! I would like to place an order.\\n\\n' +
-      'Order ID: ' + orderId + '\\n' +
-      (customerName ? 'Customer Name: ' + customerName + '\\n' : '') +
-      '\\nOrder Items:\\n' + lines.join('\\n') +
-      '\\n\\nTotal: ₹' + total +
-      '\\n\\nPlease confirm my order.';
+  'Hello! I would like to place an order.\n\n' +
+  'Order ID: ' + orderId + '\n' +
+  (customerName ? 'Customer Name: ' + customerName + '\n' : '') +
+  '\nOrder Items:\n' + lines.join('\n') +
+  '\n\nTotal: ₹' + total +
+  '\n\nPlease confirm my order.';
 
-    const whatsappUrl = 'https://wa.me/919011467516?text=' + encodeURIComponent(message);
-    window.open(whatsappUrl, '_blank', 'noopener');
-  });
+const whatsappUrl = 'https://wa.me/919011467516?text=' + encodeURIComponent(message);
+window.open(whatsappUrl, '_blank', 'noopener');
+    
 
   renderCart();
 
