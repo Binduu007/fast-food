@@ -571,6 +571,170 @@
       }
     }
 
+
+    /* ONLINE MENU AND CART */
+    .food-info .food-bottom {
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .food-price {
+      color: var(--red);
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .menu-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .item-qty {
+      width: 58px;
+      padding: 8px 5px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: white;
+      font: inherit;
+      font-weight: 700;
+    }
+
+    .add-cart {
+      background: var(--dark);
+      color: white;
+      border: 0;
+      border-radius: 25px;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .add-cart:hover {
+      background: var(--red);
+    }
+
+    .cart-panel {
+      margin-top: 42px;
+      padding: 28px;
+      background: white;
+      border: 1px solid #f0e5da;
+      border-radius: 18px;
+      box-shadow: 0 7px 25px #0000000c;
+    }
+
+    .cart-panel h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    .cart-note {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .cart-empty {
+      padding: 18px;
+      text-align: center;
+      color: var(--muted);
+      background: #fff9f1;
+      border-radius: 10px;
+    }
+
+    .cart-row {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      align-items: center;
+      gap: 15px;
+      padding: 13px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .cart-row strong {
+      font-size: 14px;
+    }
+
+    .cart-row small {
+      color: var(--muted);
+    }
+
+    .cart-quantity {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .cart-quantity button,
+    .remove-item {
+      border: 1px solid #ddd;
+      background: white;
+      border-radius: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .remove-item {
+      color: #c62828;
+    }
+
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 20px 0;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .order-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 12px 0 18px;
+    }
+
+    .order-fields input {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    .place-order {
+      width: 100%;
+      border: 0;
+      cursor: pointer;
+    }
+
+    @media(max-width: 600px) {
+      .cart-panel {
+        padding: 19px;
+      }
+
+      .cart-row {
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+      }
+
+      .cart-row .cart-quantity {
+        grid-column: 1;
+      }
+
+      .cart-row .remove-item {
+        grid-column: 2;
+        grid-row: 2;
+      }
+
+      .order-fields {
+        grid-template-columns: 1fr;
+      }
+    }
+
     /* RESPONSIVE */
 
     @media(max-width: 850px) {
@@ -749,92 +913,534 @@
         <p>From spicy Chinese flavours to everyone's favourite fast food, discover something delicious.</p>
       </div>
 
-      <div class="menu-grid">
-
+<div class="menu-grid">
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Delicious Chinese noodles" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Veg Hakka Noodles" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Chinese Noodles</h3>
-            <p>Delicious noodles tossed with vegetables and flavourful spices.</p>
+            <h3>Veg Hakka Noodles</h3>
+            <p>Noodles tossed with vegetables and Chinese sauces.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Hakka Noodles">
+                <button class="add-cart" type="button" data-id="0" data-name="Veg Hakka Noodles" data-price="90">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Chinese Manchurian dish" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Schezwan Noodles" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Manchurian</h3>
-            <p>Spicy, delicious and full of authentic Indo-Chinese flavours.</p>
+            <h3>Schezwan Noodles</h3>
+            <p>Spicy noodles with Schezwan flavour.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹100</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Schezwan Noodles">
+                <button class="add-cart" type="button" data-id="1" data-name="Schezwan Noodles" data-price="100">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Fresh delicious pizza" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Veg Fried Rice" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Pizza</h3>
-            <p>Cheesy, flavourful and loaded with delicious toppings.</p>
+            <h3>Veg Fried Rice</h3>
+            <p>Fried rice with vegetables and seasoning.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Fried Rice">
+                <button class="add-cart" type="button" data-id="2" data-name="Veg Fried Rice" data-price="90">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Juicy fresh burger" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Schezwan Fried Rice" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Burger</h3>
-            <p>Juicy burgers packed with flavour in every bite.</p>
+            <h3>Schezwan Fried Rice</h3>
+            <p>Fried rice tossed in spicy Schezwan sauce.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹100</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Schezwan Fried Rice">
+                <button class="add-cart" type="button" data-id="3" data-name="Schezwan Fried Rice" data-price="100">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Fresh sandwich" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Veg Manchurian" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Sandwich</h3>
-            <p>Fresh ingredients and delicious fillings in every sandwich.</p>
+            <h3>Veg Manchurian</h3>
+            <p>Vegetable balls served in a spicy Manchurian gravy.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹110</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Manchurian">
+                <button class="add-cart" type="button" data-id="4" data-name="Veg Manchurian" data-price="110">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
         <article class="food-card reveal">
           <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Tasty fast food meal" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Dry Manchurian" loading="lazy">
           </div>
           <div class="food-info">
-            <h3>Special Fast Food</h3>
-            <p>Enjoy delicious snacks and exciting fast-food favourites.</p>
+            <h3>Dry Manchurian</h3>
+            <p>Crispy vegetable balls tossed in Manchurian sauce.</p>
             <div class="food-bottom">
-              <strong>Must Try</strong>
-              <a href="tel:9011467516" class="order-small">Order Now</a>
+              <strong class="food-price">₹120</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Dry Manchurian">
+                <button class="add-cart" type="button" data-id="5" data-name="Dry Manchurian" data-price="120">Add to Cart</button>
+              </div>
             </div>
           </div>
         </article>
 
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Paneer Chilli" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Paneer Chilli</h3>
+            <p>Paneer tossed with capsicum, onion and sauces.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹150</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Paneer Chilli">
+                <button class="add-cart" type="button" data-id="6" data-name="Paneer Chilli" data-price="150">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Veg Momos" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Momos</h3>
+            <p>Steamed vegetable momos served with chutney.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹80</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Momos">
+                <button class="add-cart" type="button" data-id="7" data-name="Veg Momos" data-price="80">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Fried Momos" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Fried Momos</h3>
+            <p>Crispy fried vegetable momos.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹100</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Fried Momos">
+                <button class="add-cart" type="button" data-id="8" data-name="Fried Momos" data-price="100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Spring Roll" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Spring Roll</h3>
+            <p>Crispy rolls filled with vegetables.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Spring Roll">
+                <button class="add-cart" type="button" data-id="9" data-name="Spring Roll" data-price="90">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Veg Soup" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Soup</h3>
+            <p>Warm soup with mixed vegetables.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹70</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Soup">
+                <button class="add-cart" type="button" data-id="10" data-name="Veg Soup" data-price="70">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Hot & Sour Soup" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Hot & Sour Soup</h3>
+            <p>A spicy and tangy Chinese-style soup.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹80</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Hot & Sour Soup">
+                <button class="add-cart" type="button" data-id="11" data-name="Hot & Sour Soup" data-price="80">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Cheese Burger" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Cheese Burger</h3>
+            <p>Burger with cheese and fresh vegetables.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Cheese Burger">
+                <button class="add-cart" type="button" data-id="12" data-name="Cheese Burger" data-price="90">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Veg Burger" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Burger</h3>
+            <p>Vegetable patty with sauces and salad.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹70</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Burger">
+                <button class="add-cart" type="button" data-id="13" data-name="Veg Burger" data-price="70">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Paneer Burger" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Paneer Burger</h3>
+            <p>Burger with a paneer filling.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹110</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Paneer Burger">
+                <button class="add-cart" type="button" data-id="14" data-name="Paneer Burger" data-price="110">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Veg Cheese Sandwich" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Cheese Sandwich</h3>
+            <p>Grilled sandwich with vegetables and cheese.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹80</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Cheese Sandwich">
+                <button class="add-cart" type="button" data-id="15" data-name="Veg Cheese Sandwich" data-price="80">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Club Sandwich" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Club Sandwich</h3>
+            <p>Layered sandwich with a savoury filling.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹110</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Club Sandwich">
+                <button class="add-cart" type="button" data-id="16" data-name="Club Sandwich" data-price="110">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Veg Pizza" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Pizza</h3>
+            <p>Pizza topped with vegetables and cheese.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹130</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Pizza">
+                <button class="add-cart" type="button" data-id="17" data-name="Veg Pizza" data-price="130">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Cheese Pizza" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Cheese Pizza</h3>
+            <p>Pizza with extra cheese.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹150</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Cheese Pizza">
+                <button class="add-cart" type="button" data-id="18" data-name="Cheese Pizza" data-price="150">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Paneer Pizza" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Paneer Pizza</h3>
+            <p>Pizza topped with paneer and vegetables.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹170</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Paneer Pizza">
+                <button class="add-cart" type="button" data-id="19" data-name="Paneer Pizza" data-price="170">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="French Fries" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>French Fries</h3>
+            <p>Crispy salted potato fries.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹70</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for French Fries">
+                <button class="add-cart" type="button" data-id="20" data-name="French Fries" data-price="70">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Peri Peri Fries" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Peri Peri Fries</h3>
+            <p>Fries tossed with peri peri seasoning.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Peri Peri Fries">
+                <button class="add-cart" type="button" data-id="21" data-name="Peri Peri Fries" data-price="90">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Masala Maggi" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Masala Maggi</h3>
+            <p>Maggi noodles cooked with Indian spices.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹60</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Masala Maggi">
+                <button class="add-cart" type="button" data-id="22" data-name="Masala Maggi" data-price="60">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Cheese Maggi" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Cheese Maggi</h3>
+            <p>Maggi noodles with cheese.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹80</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Cheese Maggi">
+                <button class="add-cart" type="button" data-id="23" data-name="Cheese Maggi" data-price="80">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Veg Grilled Toast" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Veg Grilled Toast</h3>
+            <p>Grilled bread with vegetable filling.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹70</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Grilled Toast">
+                <button class="add-cart" type="button" data-id="24" data-name="Veg Grilled Toast" data-price="70">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Garlic Bread" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Garlic Bread</h3>
+            <p>Toasted bread with garlic flavour.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹90</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Garlic Bread">
+                <button class="add-cart" type="button" data-id="25" data-name="Garlic Bread" data-price="90">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Cheese Garlic Bread" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Cheese Garlic Bread</h3>
+            <p>Garlic bread topped with cheese.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹120</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Cheese Garlic Bread">
+                <button class="add-cart" type="button" data-id="26" data-name="Cheese Garlic Bread" data-price="120">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Cold Coffee" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Cold Coffee</h3>
+            <p>Chilled coffee drink.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹80</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Cold Coffee">
+                <button class="add-cart" type="button" data-id="27" data-name="Cold Coffee" data-price="80">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Fresh Lime Soda" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Fresh Lime Soda</h3>
+            <p>Refreshing lime soda.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹50</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Fresh Lime Soda">
+                <button class="add-cart" type="button" data-id="28" data-name="Fresh Lime Soda" data-price="50">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="food-card reveal">
+          <div class="food-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Chocolate Milkshake" loading="lazy">
+          </div>
+          <div class="food-info">
+            <h3>Chocolate Milkshake</h3>
+            <p>Cold chocolate-flavoured milkshake.</p>
+            <div class="food-bottom">
+              <strong class="food-price">₹100</strong>
+              <div class="menu-actions">
+                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Chocolate Milkshake">
+                <button class="add-cart" type="button" data-id="29" data-name="Chocolate Milkshake" data-price="100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="cart-panel" id="cart">
+        <h3>Your Cart</h3>
+        <p class="cart-note">Review your items, update quantities and enter your order ID before placing the order.</p>
+        <div id="cartItems" aria-live="polite">
+          <div class="cart-empty">Your cart is empty. Add items from the menu above.</div>
+        </div>
+        <div class="cart-total">
+          <span>Total</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+        <div class="order-fields">
+          <input type="text" id="orderId" placeholder="Enter Order ID No." aria-label="Order ID number" required>
+          <input type="text" id="customerName" placeholder="Your Name (optional)" aria-label="Your name">
+        </div>
+        <button class="btn place-order" id="placeOrder" type="button">Place Order on WhatsApp →</button>
+      </div>
       </div>
     </div>
   </section>
@@ -983,6 +1589,153 @@
   document.querySelectorAll('.reveal').forEach(element => {
     observer.observe(element);
   });
+
+
+  // Shopping cart and WhatsApp order
+  const cart = new Map();
+  const cartItemsElement = document.getElementById('cartItems');
+  const cartTotalElement = document.getElementById('cartTotal');
+
+  function renderCart() {
+    if (cart.size === 0) {
+      cartItemsElement.innerHTML = '<div class="cart-empty">Your cart is empty. Add items from the menu above.</div>';
+      cartTotalElement.textContent = '₹0';
+      return;
+    }
+
+    let total = 0;
+    cartItemsElement.innerHTML = '';
+
+    cart.forEach((item, id) => {
+      const lineTotal = item.price * item.quantity;
+      total += lineTotal;
+
+      const row = document.createElement('div');
+      row.className = 'cart-row';
+
+      const name = document.createElement('div');
+      const title = document.createElement('strong');
+      title.textContent = item.name;
+      const detail = document.createElement('small');
+      detail.textContent = ' ₹' + item.price + ' each';
+      name.appendChild(title);
+      name.appendChild(document.createElement('br'));
+      name.appendChild(detail);
+
+      const amount = document.createElement('strong');
+      amount.textContent = '₹' + lineTotal;
+
+      const quantity = document.createElement('div');
+      quantity.className = 'cart-quantity';
+
+      const minus = document.createElement('button');
+      minus.type = 'button';
+      minus.textContent = '−';
+      minus.setAttribute('aria-label', 'Decrease ' + item.name + ' quantity');
+      minus.addEventListener('click', () => updateCartQuantity(id, -1));
+
+      const count = document.createElement('span');
+      count.textContent = item.quantity;
+
+      const plus = document.createElement('button');
+      plus.type = 'button';
+      plus.textContent = '+';
+      plus.setAttribute('aria-label', 'Increase ' + item.name + ' quantity');
+      plus.addEventListener('click', () => updateCartQuantity(id, 1));
+
+      quantity.append(minus, count, plus);
+
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'remove-item';
+      remove.textContent = 'Remove';
+      remove.addEventListener('click', () => {
+        cart.delete(id);
+        renderCart();
+      });
+
+      row.append(name, amount, quantity, remove);
+      cartItemsElement.appendChild(row);
+    });
+
+    cartTotalElement.textContent = '₹' + total;
+  }
+
+  function updateCartQuantity(id, change) {
+    const item = cart.get(id);
+    if (!item) return;
+    item.quantity += change;
+    if (item.quantity <= 0) cart.delete(id);
+    renderCart();
+  }
+
+  document.querySelectorAll('.add-cart').forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.food-card');
+      const quantityInput = card.querySelector('.item-qty');
+      const quantity = Math.floor(Number(quantityInput.value));
+
+      if (!Number.isFinite(quantity) || quantity < 1 || quantity > 99) {
+        alert('Please enter a quantity between 1 and 99.');
+        quantityInput.focus();
+        return;
+      }
+
+      const id = button.dataset.id;
+      const existing = cart.get(id);
+
+      if (existing) {
+        existing.quantity += quantity;
+      } else {
+        cart.set(id, {
+          name: button.dataset.name,
+          price: Number(button.dataset.price),
+          quantity: quantity
+        });
+      }
+
+      renderCart();
+      document.getElementById('cart').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+
+  document.getElementById('placeOrder').addEventListener('click', () => {
+    const orderId = document.getElementById('orderId').value.trim();
+    const customerName = document.getElementById('customerName').value.trim();
+
+    if (cart.size === 0) {
+      alert('Please add at least one item to your cart.');
+      return;
+    }
+
+    if (!orderId) {
+      alert('Please enter your Order ID number.');
+      document.getElementById('orderId').focus();
+      return;
+    }
+
+    let total = 0;
+    const lines = [];
+
+    cart.forEach(item => {
+      const lineTotal = item.price * item.quantity;
+      total += lineTotal;
+      lines.push(item.name + ' x ' + item.quantity + ' = ₹' + lineTotal);
+    });
+
+    const message =
+      'Hello! I would like to place an order.\\n\\n' +
+      'Order ID: ' + orderId + '\\n' +
+      (customerName ? 'Customer Name: ' + customerName + '\\n' : '') +
+      '\\nOrder Items:\\n' + lines.join('\\n') +
+      '\\n\\nTotal: ₹' + total +
+      '\\n\\nPlease confirm my order.';
+
+    const whatsappUrl = 'https://wa.me/919011467516?text=' + encodeURIComponent(message);
+    window.open(whatsappUrl, '_blank', 'noopener');
+  });
+
+  renderCart();
 
   // Automatic Copyright Year
   document.getElementById('year').textContent = new Date().getFullYear();
