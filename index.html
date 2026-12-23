@@ -2,958 +2,1218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Chinese & Fast Food | Delicious Chinese Food, Burgers & More</title>
-
-  <meta name="description" content="Enjoy delicious Chinese and fast food including noodles, Manchurian, pizza, burgers, sandwiches and more. Contact us at 9011467516.">
-  <meta name="keywords" content="Chinese food, fast food, noodles, Manchurian, pizza, burger, sandwich, Chinese restaurant, fast food restaurant">
-  <meta name="author" content="Chinese & Fast Food">
-  <meta name="robots" content="index, follow">
-
-  <meta property="og:title" content="Chinese & Fast Food">
-  <meta property="og:description" content="Taste the happiness! Delicious Chinese and fast food for everyone.">
-  <meta property="og:type" content="website">
-
-  <meta name="theme-color" content="#171717">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Chinese & Fast Food",
-    "description": "Chinese and fast food restaurant serving delicious meals.",
-    "telephone": "+919011467516",
-    "servesCuisine": ["Chinese", "Fast Food"],
-    "sameAs": [
-      "https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng=="
-    ]
-  }
-  </script>
-
-  <style>
-    :root {
-      --red: #ed2929;
-      --orange: #ff6b1a;
-      --gold: #ffc247;
-      --dark: #171717;
-      --light: #fff9f1;
-      --white: #ffffff;
-      --muted: #777;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 85px;
-    }
-
-    body {
-      font-family: 'DM Sans', sans-serif;
-      background: var(--light);
-      color: var(--dark);
-      overflow-x: hidden;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    img {
-      width: 100%;
-      display: block;
-      object-fit: cover;
-    }
-
-    .container {
-      width: min(1150px, 90%);
-      margin: auto;
-    }
-
-    /* HEADER */
-
-    header {
-      background: rgba(23,23,23,.96);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      backdrop-filter: blur(15px);
-      box-shadow: 0 5px 25px #0002;
-    }
-
-    nav {
-      min-height: 75px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .logo {
-      font-family: 'Playfair Display', serif;
-      color: white;
-      font-size: 25px;
-      font-weight: 800;
-    }
-
-    .logo span {
-      color: var(--orange);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-      color: white;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .nav-cta {
-      background: var(--orange);
-      padding: 12px 20px;
-      border-radius: 30px;
-      color: white !important;
-    }
-
-    .menu-toggle {
-      display: none;
-      color: white;
-      font-size: 28px;
-      background: none;
-      border: none;
-      cursor: pointer;
-    }
-
-    /* HERO */
-
-    .hero {
-      min-height: 650px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      color: white;
-      background:
-        linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.35)),
-        url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1800&q=85') center/cover;
-    }
-
-    .hero-content {
-      max-width: 650px;
-      padding: 100px 0;
-      animation: slideUp .9s ease;
-    }
-
-    .tag {
-      display: inline-block;
-      color: var(--gold);
-      border: 1px solid var(--gold);
-      padding: 9px 17px;
-      border-radius: 30px;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      margin-bottom: 25px;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(43px, 7vw, 76px);
-      line-height: 1.12;
-      margin-bottom: 22px;
-    }
-
-    h1 span {
-      color: var(--orange);
-    }
-
-    .hero-content p {
-      font-size: 17px;
-      line-height: 1.8;
-      color: #eee;
-      max-width: 520px;
-      margin-bottom: 35px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: linear-gradient(135deg, var(--orange), var(--red));
-      color: white;
-      padding: 15px 28px;
-      border-radius: 35px;
-      font-weight: 800;
-      transition: .3s;
-      border: none;
-      cursor: pointer;
-    }
-
-    .btn:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 25px #ed292966;
-    }
-
-    .btn-outline {
-      border: 2px solid white;
-      color: white;
-      padding: 13px 26px;
-      border-radius: 35px;
-      display: inline-block;
-      margin-left: 10px;
-      font-weight: 700;
-    }
-
-    /* SECTION COMMON */
-
-    section {
-      padding: 90px 0;
-    }
-
-    .section-heading {
-      text-align: center;
-      margin-bottom: 50px;
-    }
-
-    .section-heading small {
-      color: var(--red);
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-weight: 800;
-    }
-
-    .section-heading h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(32px, 5vw, 46px);
-      margin: 12px 0;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      max-width: 550px;
-      margin: auto;
-      line-height: 1.7;
-    }
-
-    /* FEATURES */
-
-    .features {
-      background: white;
-      padding: 30px 0;
-    }
-
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 25px;
-      text-align: center;
-    }
-
-    .feature {
-      padding: 15px;
-    }
-
-    .feature-icon {
-      font-size: 35px;
-      margin-bottom: 10px;
-    }
-
-    .feature h3 {
-      font-size: 17px;
-      margin-bottom: 7px;
-    }
-
-    .feature p {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* MENU */
-
-    .menu-section {
-      background: #fff9f1;
-    }
-
-    .menu-grid {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 25px;
-    }
-
-    .food-card {
-      background: white;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 7px 25px #0000000c;
-      transition: .35s;
-    }
-
-    .food-card:hover {
-      transform: translateY(-9px);
-      box-shadow: 0 15px 35px #00000018;
-    }
-
-    .food-card img {
-      height: 220px;
-      transition: .5s;
-    }
-
-    .food-card:hover img {
-      transform: scale(1.06);
-    }
-
-    .food-image {
-      overflow: hidden;
-    }
-
-    .food-info {
-      padding: 22px;
-    }
-
-    .food-info h3 {
-      font-size: 20px;
-      margin-bottom: 8px;
-    }
-
-    .food-info p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-      margin-bottom: 17px;
-    }
-
-    .food-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .food-bottom strong {
-      color: var(--red);
-      font-size: 18px;
-    }
-
-    .order-small {
-      background: var(--dark);
-      color: white;
-      padding: 9px 16px;
-      border-radius: 25px;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    /* ABOUT */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      gap: 60px;
-    }
-
-    .about-img {
-      position: relative;
-    }
-
-    .about-img img {
-      height: 450px;
-      border-radius: 25px;
-    }
-
-    .about-content small {
-      color: var(--red);
-      font-weight: 800;
-      letter-spacing: 3px;
-    }
-
-    .about-content h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 43px;
-      margin: 17px 0;
-      line-height: 1.2;
-    }
-
-    .about-content p {
-      color: var(--muted);
-      line-height: 1.9;
-      margin-bottom: 20px;
-    }
-
-    .about-list {
-      list-style: none;
-      margin-bottom: 28px;
-    }
-
-    .about-list li {
-      margin: 13px 0;
-      font-weight: 600;
-    }
-
-    .about-list li::before {
-      content: '✓';
-      color: var(--red);
-      font-weight: 900;
-      margin-right: 12px;
-    }
-
-    /* OFFER */
-
-    .offer {
-      background:
-        linear-gradient(90deg, #a91515ed, #e94319db),
-        url('https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1500&q=80') center/cover;
-      text-align: center;
-      color: white;
-    }
-
-    .offer h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(35px, 5vw, 55px);
-      margin-bottom: 15px;
-    }
-
-    .offer p {
-      margin-bottom: 30px;
-      color: #fff0e5;
-    }
-
-    .offer .btn {
-      background: white;
-      color: var(--red);
-    }
-
-    /* CONTACT */
-
-    .contact {
-      background: white;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-    }
-
-    .contact-card {
-      padding: 35px;
-      border-radius: 20px;
-      background: #fff9f1;
-      border: 1px solid #f4e6d9;
-    }
-
-    .contact-card h3 {
-      font-size: 24px;
-      margin-bottom: 15px;
-    }
-
-    .contact-card p {
-      color: var(--muted);
-      line-height: 1.8;
-      margin-bottom: 20px;
-    }
-
-    .contact-link {
-      display: block;
-      padding: 14px;
-      background: white;
-      margin: 12px 0;
-      border-radius: 10px;
-      font-weight: 700;
-      transition: .3s;
-    }
-
-    .contact-link:hover {
-      color: var(--red);
-      transform: translateX(5px);
-    }
-
-    /* FOOTER */
-
-    footer {
-      background: var(--dark);
-      color: white;
-      padding: 50px 0 20px;
-      text-align: center;
-    }
-
-    footer .logo {
-      font-size: 30px;
-      margin-bottom: 15px;
-      display: inline-block;
-    }
-
-    footer p {
-      color: #aaa;
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .social {
-      display: flex;
-      justify-content: center;
-      gap: 15px;
-      margin: 25px 0;
-    }
-
-    .social a {
-      padding: 12px 20px;
-      background: #ffffff12;
-      border-radius: 30px;
-      transition: .3s;
-    }
-
-    .social a:hover {
-      background: var(--orange);
-    }
-
-    .copyright {
-      border-top: 1px solid #ffffff20;
-      margin-top: 30px;
-      padding-top: 20px;
-    }
-
-    /* WHATSAPP FLOAT */
-
-    .whatsapp {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 999;
-      background: #20c65a;
-      color: white;
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 27px;
-      box-shadow: 0 5px 20px #0003;
-      transition: .3s;
-    }
-
-    .whatsapp:hover {
-      transform: scale(1.1);
-    }
-
-    /* SCROLL ANIMATION */
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(35px);
-      transition: opacity .8s ease, transform .8s ease;
-    }
-
-    .reveal.active {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @keyframes slideUp {
-      from {
-        opacity: 0;
-        transform: translateY(35px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-
-    /* ONLINE MENU AND CART */
-    .food-info .food-bottom {
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .food-price {
-      color: var(--red);
-      font-size: 19px;
-      font-weight: 800;
-    }
-
-    .menu-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .item-qty {
-      width: 58px;
-      padding: 8px 5px;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      background: white;
-      font: inherit;
-      font-weight: 700;
-    }
-
-    .add-cart {
-      background: var(--dark);
-      color: white;
-      border: 0;
-      border-radius: 25px;
-      padding: 10px 14px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .add-cart:hover {
-      background: var(--red);
-    }
-
-    .cart-panel {
-      margin-top: 42px;
-      padding: 28px;
-      background: white;
-      border: 1px solid #f0e5da;
-      border-radius: 18px;
-      box-shadow: 0 7px 25px #0000000c;
-    }
-
-    .cart-panel h3 {
-      font-family: 'Playfair Display', serif;
-      font-size: 28px;
-      margin-bottom: 8px;
-    }
-
-    .cart-note {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 20px;
-    }
-
-    .cart-empty {
-      padding: 18px;
-      text-align: center;
-      color: var(--muted);
-      background: #fff9f1;
-      border-radius: 10px;
-    }
-
-    .cart-row {
-      display: grid;
-      grid-template-columns: 1fr auto auto auto;
-      align-items: center;
-      gap: 15px;
-      padding: 13px 0;
-      border-bottom: 1px solid #eee;
-    }
-
-    .cart-row strong {
-      font-size: 14px;
-    }
-
-    .cart-row small {
-      color: var(--muted);
-    }
-
-    .cart-quantity {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
-
-    .cart-quantity button,
-    .remove-item {
-      border: 1px solid #ddd;
-      background: white;
-      border-radius: 6px;
-      padding: 5px 10px;
-      cursor: pointer;
-      font-weight: 700;
-    }
-
-    .remove-item {
-      color: #c62828;
-    }
-
-    .cart-total {
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      padding: 20px 0;
-      font-size: 20px;
-      font-weight: 800;
-    }
-
-    .order-fields {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin: 12px 0 18px;
-    }
-
-    .order-fields input {
-      width: 100%;
-      padding: 13px;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      font: inherit;
-    }
-
-    .place-order {
-      width: 100%;
-      border: 0;
-      cursor: pointer;
-    }
-
-    @media(max-width: 600px) {
-      .cart-panel {
-        padding: 19px;
-      }
-
-      .cart-row {
-        grid-template-columns: 1fr auto;
-        gap: 8px;
-      }
-
-      .cart-row .cart-quantity {
-        grid-column: 1;
-      }
-
-      .cart-row .remove-item {
-        grid-column: 2;
-        grid-row: 2;
-      }
-
-      .order-fields {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* RESPONSIVE */
-
-    @media(max-width: 850px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav-links {
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: var(--dark);
-        display: none;
-        flex-direction: column;
-        padding: 25px;
-        gap: 23px;
-      }
-
-      .nav-links.show {
-        display: flex;
-      }
-
-      .menu-grid {
-        grid-template-columns: repeat(2,1fr);
-      }
-
-      .about-grid {
-        gap: 30px;
-      }
-    }
-
-    @media(max-width: 600px) {
-      section {
-        padding: 65px 0;
-      }
-
-      .hero {
-        min-height: 570px;
-        background-position: 60% center;
-      }
-
-      .hero-content {
-        padding: 70px 0;
-      }
-
-      .hero-content p {
-        font-size: 15px;
-      }
-
-      .btn-outline {
-        margin: 15px 0 0;
-      }
-
-      .feature-grid {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-
-      .menu-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .food-card img {
-        height: 240px;
-      }
-
-      .about-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-img img {
-        height: 320px;
-      }
-
-      .about-content h2 {
-        font-size: 34px;
-      }
-
-      .contact-card {
-        padding: 25px;
-      }
-    }
-
-    @media(prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        animation: none !important;
-        transition: none !important;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Royal Kitchen | Fresh Food & Online Restaurant Ordering</title>
+
+<meta name="description" content="Enjoy freshly prepared Indian food, delicious biryani, pizza, burgers, Chinese dishes and more at Royal Kitchen. Explore our menu and order conveniently through WhatsApp.">
+<meta name="keywords" content="restaurant, online food ordering, Indian restaurant, biryani, pizza, burger, Chinese food, food delivery">
+<meta name="author" content="Royal Kitchen">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#173D32">
+
+<meta property="og:title" content="Royal Kitchen - Fresh Food, Made With Love">
+<meta property="og:description" content="Explore our delicious menu and order your favourite food.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #173D32;
+  --green2: #245744;
+  --gold: #C69B52;
+  --cream: #F8F5EE;
+  --white: #FFFFFF;
+  --dark: #222821;
+  --muted: #77796F;
+  --border: #E9E3D8;
+  --shadow: 0 10px 35px rgba(30,50,35,.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+html { scroll-behavior: smooth; }
+
+button, input, textarea {
+  font: inherit;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: min(1160px, 92%);
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  background: var(--green);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px #0002;
+}
+
+.nav {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: #E9C77F;
+}
+
+.logo small {
+  display: block;
+  font: 9px 'DM Sans', sans-serif;
+  letter-spacing: 4px;
+  color: white;
+  text-align: center;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  color: #eee;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: #E9C77F; }
+
+.nav-order {
+  background: var(--gold);
+  color: #17251D;
+  padding: 11px 20px;
+  border-radius: 5px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  background:
+  linear-gradient(90deg,rgba(15,35,26,.94),rgba(15,35,26,.76),rgba(15,35,26,.30)),
+  url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85');
+  background-position: center;
+  background-size: cover;
+  color: white;
+  padding: 110px 0;
+}
+
+.hero-content { max-width: 650px; }
+
+.eyebrow {
+  color: #E8C57E;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px,6vw,70px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  color: #E2E6DF;
+  font-size: 15px;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #18251D;
+  padding: 14px 25px;
+  border-radius: 5px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+}
+
+.outline-btn {
+  display: inline-block;
+  padding: 13px 24px;
+  border: 1px solid #ffffff90;
+  color: white;
+  margin-left: 10px;
+  border-radius: 5px;
+}
+
+.hero-trust {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #eee;
+}
+
+/* TRUST BAR */
+
+.trust-bar {
+  background: white;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+  text-align: center;
+}
+
+.trust-item strong {
+  display: block;
+  color: var(--green);
+  font-size: 14px;
+}
+
+.trust-item span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* SECTION */
+
+section { padding: 75px 0; }
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading small {
+  color: #B4873F;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 38px;
+  color: var(--green);
+  margin: 8px 0;
+}
+
+.section-heading p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* MENU */
+
+.menu-section { background: #F8F5EE; }
+
+.menu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  padding: 13px 16px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 6px;
+  outline: none;
+  width: 270px;
+}
+
+.categories {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.category-btn {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 9px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #555;
+}
+
+.category-btn.active,
+.category-btn:hover {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.food-card {
+  background: white;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .3s;
+  border: 1px solid #eee;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+}
+
+.food-image {
+  height: 175px;
+  position: relative;
+  overflow: hidden;
+  background: #eee;
+}
+
+.food-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.food-card:hover .food-image img {
+  transform: scale(1.05);
+}
+
+.food-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: white;
+  color: var(--green);
+  padding: 5px 10px;
+  font-size: 10px;
+  border-radius: 3px;
+  font-weight: 800;
+}
+
+.food-info { padding: 17px; }
+
+.food-info h3 {
+  font-size: 16px;
+  color: var(--green);
+  margin-bottom: 5px;
+}
+
+.food-info p {
+  font-size: 11px;
+  color: var(--muted);
+  min-height: 35px;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.price {
+  font-size: 19px;
+  font-weight: 800;
+  color: #A27635;
+}
+
+.add-btn {
+  border: 1px solid var(--green);
+  background: white;
+  color: var(--green);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: var(--green);
+  color: white;
+}
+
+/* ABOUT */
+
+.about {
+  background: white;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about h2 {
+  font: 42px 'Playfair Display',serif;
+  color: var(--green);
+  margin-bottom: 18px;
+}
+
+.about p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.about-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.about-points div {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.process-card {
+  background: white;
+  padding: 30px 20px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.process-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.process-card h3 {
+  color: var(--green);
+  font-family: 'Playfair Display',serif;
+  margin-bottom: 8px;
+}
+
+.process-card p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* CART */
+
+.cart-section { background: white; }
+
+.cart-box {
+  max-width: 800px;
+  margin: auto;
+  background: #FCFBF8;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.cart-box h3 {
+  font: 25px 'Playfair Display',serif;
+  color: var(--green);
+  margin-bottom: 18px;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 30px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding: 13px 0;
+  font-size: 13px;
+}
+
+.cart-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty-btn {
+  background: var(--green);
+  color: white;
+  border: none;
+  width: 27px;
+  height: 27px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #B54435;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.checkout-form {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  border-color: var(--green);
+}
+
+.checkout-form textarea {
+  grid-column: 1/-1;
+  resize: vertical;
+  min-height: 75px;
+}
+
+.checkout-form .full {
+  grid-column: 1/-1;
+}
+
+.place-order {
+  background: #188B4B;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 800;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.place-order:hover { background: #126B39; }
+
+.form-note {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #102C23;
+  color: white;
+  padding: 55px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+}
+
+footer h3 {
+  color: #E9C77F;
+  font: 24px 'Playfair Display',serif;
+  margin-bottom: 15px;
+}
+
+footer p, footer a {
+  color: #C4CCC5;
+  font-size: 12px;
+  display: block;
+  margin-bottom: 9px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff25;
+  margin-top: 35px;
+  padding-top: 20px;
+  font-size: 11px;
+  color: #aaa;
+  text-align: center;
+}
+
+.call-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--green);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50px;
+  z-index: 99;
+  box-shadow: 0 5px 20px #0003;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+@media(max-width:850px) {
+  .menu-grid { grid-template-columns: repeat(2,1fr); }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-img { height: 300px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media(max-width:550px) {
+  .nav { height: 65px; }
+  .nav-links { display: none; }
+  .hero { padding: 80px 0; }
+  .hero h1 { font-size: 43px; }
+  section { padding: 55px 0; }
+  .section-heading h2 { font-size: 31px; }
+  .menu-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .food-image { height: 125px; }
+  .food-info { padding: 11px; }
+  .food-info h3 { font-size: 13px; }
+  .food-info p { font-size: 10px; }
+  .price { font-size: 15px; }
+  .add-btn { padding: 6px 9px; font-size: 10px; }
+  .trust-grid { grid-template-columns: 1fr; gap: 13px; }
+  .process-grid { grid-template-columns: 1fr; }
+  .checkout-form { grid-template-columns: 1fr; }
+  .checkout-form textarea,
+  .checkout-form .full { grid-column: auto; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .search-box { width: 100%; }
+  .outline-btn { margin: 10px 0 0; }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <a href="#home" class="logo">Chinese <span>&</span> Fast Food.</a>
+<div class="container nav">
+  <a href="#" class="logo">
+    ROYAL KITCHEN
+    <small>FRESH • AUTHENTIC • DELICIOUS</small>
+  </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#menu">Our Menu</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact</a>
-        <a href="tel:9011467516" class="nav-cta">Order Now</a>
-      </div>
-    </nav>
-  </div>
+  <button class="nav-order" onclick="document.getElementById('cart').scrollIntoView()">
+    🛒 Cart <span id="cartCount">0</span>
+  </button>
+</div>
 </header>
 
 <main>
 
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <span class="tag">FRESH • TASTY • DELICIOUS</span>
+<section class="hero" id="home">
+<div class="container">
+  <div class="hero-content">
+    <div class="eyebrow">Welcome to Royal Kitchen</div>
 
-        <h1>
-          Taste The<br>
-          <span>Happiness!</span>
-        </h1>
+    <h1>Good Food.<br>Great Moments.</h1>
 
-        <p>
-          Welcome to Chinese & Fast Food! Enjoy delicious Chinese
-          dishes and mouth-watering fast food prepared to make
-          every bite special.
-        </p>
+    <p>
+      Experience the authentic taste of freshly prepared food.
+      Every dish is made with care, quality ingredients and a passion
+      for great flavour.
+    </p>
 
-        <a href="#menu" class="btn">Explore Our Menu →</a>
-        <a href="tel:9011467516" class="btn-outline">Call Now</a>
-      </div>
+    <a href="#menu" class="primary-btn">EXPLORE OUR MENU →</a>
+    <a href="tel:9011467516" class="outline-btn">CALL US</a>
+
+    <div class="hero-trust">
+      <span>✓ Freshly Prepared</span>
+      <span>✓ Quality Ingredients</span>
+      <span>✓ Customer First</span>
     </div>
-  </section>
+  </div>
+</div>
+</section>
 
-  <!-- FEATURES -->
-  <div class="features">
-    <div class="container feature-grid">
-      <div class="feature">
-        <div class="feature-icon">🍜</div>
-        <h3>Delicious Food</h3>
-        <p>Enjoy tasty Chinese and fast food.</p>
-      </div>
+<div class="trust-bar">
+<div class="container trust-grid">
+  <div class="trust-item">
+    <strong>✦ Quality Ingredients</strong>
+    <span>Carefully selected ingredients</span>
+  </div>
+  <div class="trust-item">
+    <strong>✦ Fresh Preparation</strong>
+    <span>Prepared when ordered</span>
+  </div>
+  <div class="trust-item">
+    <strong>✦ Easy Ordering</strong>
+    <span>Convenient WhatsApp ordering</span>
+  </div>
+</div>
+</div>
 
-      <div class="feature">
-        <div class="feature-icon">🔥</div>
-        <h3>Freshly Prepared</h3>
-        <p>Food prepared fresh for every order.</p>
-      </div>
+<section class="menu-section" id="menu">
+<div class="container">
 
-      <div class="feature">
-        <div class="feature-icon">❤️</div>
-        <h3>Made With Love</h3>
-        <p>Great taste and customer satisfaction.</p>
-      </div>
+  <div class="section-heading">
+    <small>Our Specialities</small>
+    <h2>Explore Our Menu</h2>
+    <p>Discover delicious food for every mood and every occasion.</p>
+  </div>
+
+  <div class="menu-top">
+    <h3 style="color:#173D32">Our Food Collection</h3>
+    <input class="search-box" id="searchInput"
+      type="search" placeholder="Search your favourite food..."
+      aria-label="Search menu">
+  </div>
+
+  <div class="categories" id="categories">
+    <button class="category-btn active" data-cat="All">All Items</button>
+    <button class="category-btn" data-cat="Starters">Starters</button>
+    <button class="category-btn" data-cat="Main Course">Main Course</button>
+    <button class="category-btn" data-cat="Biryani">Biryani</button>
+    <button class="category-btn" data-cat="Chinese">Chinese</button>
+    <button class="category-btn" data-cat="Pizza">Pizza</button>
+    <button class="category-btn" data-cat="Beverages">Beverages</button>
+    <button class="category-btn" data-cat="Desserts">Desserts</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid"></div>
+
+  <p id="noResults" style="display:none;text-align:center;padding:30px">
+    No matching food items found.
+  </p>
+
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-grid">
+
+  <img class="about-img"
+  src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85"
+  alt="Restaurant dining interior">
+
+  <div>
+    <div class="eyebrow">Our Story</div>
+    <h2>More Than Just A Meal</h2>
+
+    <p>
+      We believe that great food brings people together.
+      Our focus is on serving delicious meals with attention
+      to taste, freshness and customer satisfaction.
+    </p>
+
+    <p>
+      From everyday favourites to special meals, we aim
+      to make every dining experience memorable.
+    </p>
+
+    <div class="about-points">
+      <div>✓ Fresh Ingredients</div>
+      <div>✓ Hygienic Preparation</div>
+      <div>✓ Delicious Recipes</div>
+      <div>✓ Friendly Service</div>
     </div>
   </div>
 
-  <!-- MENU -->
-  <section class="menu-section" id="menu">
-    <div class="container">
+</div>
+</section>
 
-      <div class="section-heading reveal">
-        <small>Our Specialities</small>
-        <h2>Explore Our Delicious Menu</h2>
-        <p>From spicy Chinese flavours to everyone's favourite fast food, discover something delicious.</p>
+<section>
+<div class="container">
+  <div class="section-heading">
+    <small>Our Commitment</small>
+    <h2>How We Prepare Your Food</h2>
+    <p>Care and attention at every step.</p>
+  </div>
+
+  <div class="process-grid">
+    <div class="process-card">
+      <div class="process-icon">🥬</div>
+      <h3>01. Fresh Ingredients</h3>
+      <p>We select ingredients with a focus on freshness and quality.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="process-icon">👨‍🍳</div>
+      <h3>02. Expert Preparation</h3>
+      <p>Our kitchen prepares dishes with care and attention to taste.</p>
+    </div>
+
+    <div class="process-card">
+      <div class="process-icon">🍱</div>
+      <h3>03. Ready To Enjoy</h3>
+      <p>Your meal is packed and prepared for convenient collection or delivery.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="cart-section" id="cart">
+<div class="container">
+
+  <div class="section-heading">
+    <small>Your Selection</small>
+    <h2>Your Shopping Cart</h2>
+    <p>Review your food selection before placing your order.</p>
+  </div>
+
+  <div class="cart-box">
+    <h3>🛒 Order Summary</h3>
+
+    <div id="cartItems">
+      <div class="cart-empty">Your cart is empty. Add something delicious!</div>
+    </div>
+
+    <div class="total">
+      <span>Total Amount</span>
+      <span id="totalAmount">₹0</span>
+    </div>
+
+    <form id="checkoutForm" onsubmit="placeOrder(event)">
+
+      <div class="checkout-form">
+
+        <input type="text" id="customerName"
+          placeholder="Customer Name *" required maxlength="80">
+
+        <input type="tel" id="customerPhone"
+          placeholder="Mobile Number *" required
+          pattern="[0-9]{10}" maxlength="10"
+          title="Enter a valid 10-digit mobile number">
+
+        <input type="text" id="externalOrderId"
+          placeholder="Zomato / Swiggy Order ID (Optional)"
+          maxlength="60">
+
+        <input type="text" id="orderPlatform"
+          placeholder="Platform (Zomato / Swiggy / Direct)">
+
+        <textarea id="customerAddress"
+          placeholder="Delivery Address / Pickup Details *"
+          required maxlength="500"></textarea>
+
+        <textarea id="customerNote"
+          placeholder="Special instructions (Optional)"
+          maxlength="300"></textarea>
+
       </div>
 
-<div class="menu-grid">
-        <article class="food-card reveal">
-          <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80" alt="Veg Hakka Noodles" loading="lazy">
-          </div>
-          <div class="food-info">
-            <h3>Veg Hakka Noodles</h3>
-            <p>Noodles tossed with vegetables and Chinese sauces.</p>
-            <div class="food-bottom">
-              <strong class="food-price">₹90</strong>
-              <div class="menu-actions">
-                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Veg Hakka Noodles">
-                <button class="add-cart" type="button" data-id="0" data-name="Veg Hakka Noodles" data-price="90">Add to Cart</button>
-              </div>
-            </div>
-          </div>
-        </article>
+      <button type="submit" class="place-order">
+        ✓ PLACE ORDER ON WHATSAPP
+      </button>
 
-        <article class="food-card reveal">
-          <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=700&q=80" alt="Schezwan Noodles" loading="lazy">
-          </div>
-          <div class="food-info">
-            <h3>Schezwan Noodles</h3>
-            <p>Spicy noodles with Schezwan flavour.</p>
-            <div class="food-bottom">
-              <strong class="food-price">₹100</strong>
-              <div class="menu-actions">
-                <input class="item-qty" type="number" min="1" max="99" value="1" aria-label="Quantity for Schezwan Noodles">
-                <button class="add-cart" type="button" data-id="1" data-name="Schezwan Noodles" data-price="100">Add to Cart</button>
-              </div>
-            </div>
-          </div>
-        </article>
+      <p class="form-note">
+        Your order details will open in WhatsApp.
+        Please press SEND in WhatsApp to confirm your order with the restaurant.
+      </p>
 
-        <article class="food-card reveal">
-          <div class="food-image">
-            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Veg Fried Rice" loading="lazy">
-          </div>
-          <div class="food-info">
-            <h3>Veg Fried Rice</h3>
-            <p>Fried rice with vegetables and seasoning.</p>
-            <div class="food-bottom">
-      
+    </form>
+  </div>
+</div>
+</section>
+
+</main>
+
+<footer id="contact">
+<div class="container">
+
+  <div class="footer-grid">
+
+    <div>
+      <h3>Royal Kitchen</h3>
+      <p>
+        Serving delicious food with a commitment to quality,
+        freshness and customer satisfaction.
+      </p>
+      <p>Good Food. Great Moments.</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#cart">Place Order</a>
+    </div>
+
+    <div>
+      <h3>Contact Us</h3>
+      <a href="tel:9011467516">☎ 9011467516</a>
+      <a href="https://wa.me/919011467516" target="_blank" rel="noopener">WhatsApp Us</a>
+      <p>For food orders and enquiries</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © <span id="year"></span> Royal Kitchen. All Rights Reserved.
+  </div>
+
+</div>
+</footer>
+
+<a href="tel:9011467516" class="call-float">☎ Call Restaurant</a>
+
+<script>
+
+// RESTAURANT CONFIGURATION
+const WHATSAPP_NUMBER = "919011467516";
+
+// MENU DATABASE
+const menu = [
+
+ {id:1,name:"Veg Spring Rolls",price:120,cat:"Starters",desc:"Crispy rolls with fresh vegetables.",img:"photo-1544025162-d76694265947"},
+ {id:2,name:"Paneer Tikka",price:180,cat:"Starters",desc:"Marinated paneer grilled to perfection.",img:"photo-1567188040759-fb8a883dc6d8"},
+ {id:3,name:"Veg Manchurian",price:150,cat:"Starters",desc:"Vegetable balls in a spicy sauce.",img:"photo-1513104890138-7c749659a591"},
+ {id:4,name:"Chicken Tikka",price:220,cat:"Starters",desc:"Classic Indian grilled chicken.",img:"photo-1599487488170-d11ec9c172f0"},
+ {id:5,name:"French Fries",price:90,cat:"Starters",desc:"Golden crispy salted potato fries.",img:"photo-1573080496219-bb080dd4f877"},
+
+ {id:6,name:"Veg Thali",price:160,cat:"Main Course",desc:"A complete traditional Indian meal.",img:"photo-1546833999-b9f581a1996d"},
+ {id:7,name:"Paneer Butter Masala",price:190,cat:"Main Course",desc:"Paneer in rich creamy tomato gravy.",img:"photo-1631452180519-c014fe946bc7"},
+ {id:8,name:"Dal Tadka",price:130,cat:"Main Course",desc:"Traditional yellow lentils with spices.",img:"photo-1546833999-b9f581a1996d"},
+ {id:9,name:"Butter Naan",price:40,cat:"Main Course",desc:"Soft naan topped with butter.",img:"photo-1601050690597-df0568f70950"},
+ {id:10,name:"Veg Pulao",price:150,cat:"Main Course",desc:"Fragrant rice with seasonal vegetables.",img:"photo-1512058564366-18510be2db19"},
+ {id:11,name:"Chicken Curry",price:220,cat:"Main Course",desc:"Traditional chicken curry.",img:"photo-1603894584373-5ac82b2ae398"},
+
+ {id:12,name:"Veg Biryani",price:170,cat:"Biryani",desc:"Aromatic basmati rice and vegetables.",img:"photo-1563379091339-03246963d96c"},
+ {id:13,name:"Chicken Biryani",price:220,cat:"Biryani",desc:"Classic dum cooked chicken biryani.",img:"photo-1563379091339-03246963d96c"},
+ {id:14,name:"Egg Biryani",price:180,cat:"Biryani",desc:"Spiced rice with boiled eggs.",img:"photo-1563379091339-03246963d96c"},
+ {id:15,name:"Paneer Biryani",price:190,cat:"Biryani",desc:"Delicious biryani with paneer.",img:"photo-1563379091339-03246963d96c"},
+
+ {id:16,name:"Veg Hakka Noodles",price:140,cat:"Chinese",desc:"Stir fried noodles with vegetables.",img:"photo-1585032226651-759b368d7246"},
+ {id:17,name:"Chicken Noodles",price:180,cat:"Chinese",desc:"Chinese style chicken noodles.",img:"photo-1585032226651-759b368d7246"},
+ {id:18,name:"Veg Fried Rice",price:140,cat:"Chinese",desc:"Classic vegetable fried rice.",img:"photo-1603133872878-684f208fb84b"},
+ {id:19,name:"Chicken Fried Rice",price:180,cat:"Chinese",desc:"Rice stir fried with chicken.",img:"photo-1603133872878-684f208fb84b"},
+ {id:20,name:"Chilli Paneer",price:180,cat:"Chinese",desc:"Paneer tossed in chilli sauce.",img:"photo-1567188040759-fb8a883dc6d8"},
+
+ {id:21,name:"Margherita Pizza",price:180,cat:"Pizza",desc:"Classic cheese and tomato pizza.",img:"photo-1574071318508-1cdbab80d002"},
+ {id:22,name:"Farmhouse Pizza",price:240,cat:"Pizza",desc:"Loaded with fresh vegetables.",img:"photo-1513104890138-7c749659a591"},
+ {id:23,name:"Paneer Pizza",price:250,cat:"Pizza",desc:"Topped with paneer and cheese.",img:"photo-1574071318508-1cdbab80d002"},
+ {id:24,name:"Veg Burger",price:110,cat:"Pizza",desc:"Crispy vegetable burger.",img:"photo-1568901346375-23c9450c58cd"},
+
+ {id:25,name:"Cold Coffee",price:100,cat:"Beverages",desc:"Refreshing chilled coffee.",img:"photo-1461023058943-07fcbe16d735"},
+ {id:26,name:"Fresh Lime Soda",price:60,cat:"Beverages",desc:"Refreshing lemon soda.",img:"photo-1513558161293-cdaf765edfd4"},
+ {id:27,name:"Mango Shake",price:100,cat:"Beverages",desc:"Creamy seasonal mango shake.",img:"photo-1572490122747-3968b75cc699"},
+ {id:28,name:"Masala Chai",price:30,cat:"Beverages",desc:"Traditional Indian spiced tea.",img:"photo-1571934811356-5cc061b6821f"},
+
+ {id:29,name:"Chocolate Brownie",price:100,cat:"Desserts",desc:"Rich chocolate brownie.",img:"photo-1606313564200-e75d5e30476c"},
+ {id:30,name:"Gulab Jamun",price:60,cat:"Desserts",desc:"Soft traditional sweet dumplings.",img:"photo-1666190092159-6e3f6e5b3a0f"},
+ {id:31,name:"Ice Cream",price:80,cat:"Desserts",desc:"Delicious creamy ice cream.",img:"photo-1501446529957-6226bd447c46"},
+ {id:32,name:"Rasmalai",price:90,cat:"Desserts",desc:"Soft cheese dumplings in sweet milk.",img:"photo-1488477181946-6428a0291777"}
+
+];
+
+let cart = {};
+let activeCategory = "All";
+
+// RENDER MENU
+function renderMenu() {
+
+ const grid = document.getElementById("menuGrid");
+ const search = document.getElementById("searchInput").value.toLowerCase();
+
+ const filtered = menu.filter(item =>
+   (activeCategory === "All" || item.cat === activeCategory) &&
+   (item.name.toLowerCase().includes(search) ||
+    item.desc.toLowerCase().includes(search))
+ );
+
+ grid.innerHTML = "";
+
+ filtered.forEach(item => {
+
+   const card = document.createElement("article");
+   card.className = "food-card";
+
+   card.innerHTML = `
+     <div class="food-image">
+       <img src="https://images.unsplash.com/${item.img}?auto=format&fit=crop&w=600&q=75"
+         alt="${item.name}" loading="lazy">
+       <span class="food-tag">${item.cat}</span>
+     </div>
+
+     <div class="food-info">
+       <h3>${item.name}</h3>
+       <p>${item.desc}</p>
+
+       <div class="food-bottom">
+         <span class="price">₹${item.price}</span>
+         <button class="add-btn" onclick="addToCart(${item.id})">
+           + ADD
+         </button>
+       </div>
+     </div>
+   `;
+
+   grid.appendChild(card);
+ });
+
+ document.getElementById("noResults").style.display =
+   filtered.length ? "none" : "block";
+}
+
+// ADD TO CART
+function addToCart(id) {
+ cart[id] = (cart[id] || 0) + 1;
+ renderCart();
+}
+
+// CHANGE QUANTITY
+function changeQty(id, amount) {
+ cart[id] = (cart[id] || 0) + amount;
+
+ if(cart[id] <= 0) delete cart[id];
+
+ renderCart();
+}
+
+// REMOVE ITEM
+function removeItem(id) {
+ delete cart[id];
+ renderCart();
+}
+
+// RENDER CART
+function renderCart() {
+
+ const container = document.getElementById("cartItems");
+
+ const ids = Object.keys(cart);
+
+ let total = 0;
+ let count = 0;
+
+ if(!ids.length) {
+   container.innerHTML =
+   '<div class="cart-empty">Your cart is empty. Add something delicious!</div>';
+ } else {
+
+   container.innerHTML = "";
+
+   ids.forEach(id => {
+
+     const item = menu.find(x => x.id === Number(id));
+     const qty = cart[id];
+     const amount = item.price * qty;
+
+     total += amount;
+     count += qty;
+
+     const row = document.createElement("div");
+     row.className = "cart-row";
+
+     row.innerHTML = `
+       <div>
+         <strong>${item.name}</strong><br>
+         ₹${item.price} × ${qty} = ₹${amount}
+       </div>
+
+       <div class="cart-controls">
+         <button class="qty-btn" onclick="changeQty(${id},-1)">−</button>
+         <strong>${qty}</strong>
+         <button class="qty-btn" onclick="changeQty(${id},1)">+</button>
+         <button class="remove-btn" onclick="removeItem(${id})">Remove</button>
+       </div>
+     `;
+
+     container.appendChild(row);
+   });
+ }
+
+ document.getElementById("totalAmount").textContent = "₹" + total;
+ document.getElementById("cartCount").textContent = count;
+}
+
+// CATEGORY FILTER
+document.querySelectorAll(".category-btn").forEach(button => {
+
+ button.addEventListener("click", () => {
+
+   document.querySelectorAll(".category-btn")
+     .forEach(btn => btn.classList.remove("active"));
+
+   button.classList.add("active");
+
+   activeCategory = button.dataset.cat;
+   renderMenu();
+ });
+});
+
+// SEARCH
+document.getElementById("searchInput")
+.addEventListener("input", renderMenu);
+
+// PLACE ORDER ON WHATSAPP
+function placeOrder(event) {
+
+ event.preventDefault();
+
+ const ids = Object.keys(cart);
+
+ if(!ids.length) {
+   alert("Please add food items to your cart first.");
+   return;
+ }
+
+ const name = document.getElementById("customerName").value.trim();
+ const phone = document.getElementById("customerPhone").value.trim();
+ const externalId = document.getElementById("externalOrderId").value.trim();
+ const platform = document.getElementById("orderPlatform").value.trim();
+ const address = document.getElementById("customerAddress").value.trim();
+ const note = document.getElementById("customerNote").value.trim();
+
+ if(!/^[0-9]{10}$/.test(phone)) {
+   alert("Please enter a valid 10-digit mobile number.");
+   return;
+ }
+
+ let total = 0;
+ let message = "🍽️ *NEW RESTAURANT ORDER*\n";
+ message += "━━━━━━━━━━━━━━━━━━\n\n";
+
+ message += "👤 *Customer:* " + name + "\n";
+ message += "📞 *Mobile:* " + phone + "\n";
+ message += "📦 *Platform:* " + (platform || "Direct") + "\n";
+
+ if(externalId) {
+   message += "🔖 *Zomato/Swiggy Order ID:* " + externalId + "\n";
+ }
+
+ message += "\n🛒 *ORDER ITEMS*\n";
+ message += "━━━━━━━━━━━━━━━━━━\n";
+
+ ids.forEach(id => {
+
+   const item = menu.find(x => x.id === Number(id));
+   const qty = cart[id];
+   const amount = item.price * qty;
+
+   total += amount;
+
+   message += "\n" + item.name;
+   message += "\n" + qty + " × ₹" + item.price + " = ₹" + amount + "\n";
+ });
+
+ message += "\n━━━━━━━━━━━━━━━━━━\n";
+ message += "💰 *TOTAL: ₹" + total + "*\n";
+ message += "━━━━━━━━━━━━━━━━━━\n\n";
+
+ message += "📍 *Address / Pickup Details:*\n" + address + "\n";
+
+ if(note) {
+   message += "\n📝 *Special Instructions:*\n" + note + "\n";
+ }
+
+ message += "\nPlease confirm this order. Thank you! 🙏";
+
+ const whatsappURL =
+   "https://wa.me/" + WHATSAPP_NUMBER +
+   "?text=" + encodeURIComponent(message);
+
+ window.open(whatsappURL, "_blank");
+
+}
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+renderMenu();
+renderCart();
+
+</script>
+
+<!-- RESTAURANT STRUCTURED DATA FOR SEARCH ENGINES -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Royal Kitchen",
+  "description": "Freshly prepared Indian and international food.",
+  "telephone": "+919011467516",
+  "servesCuisine": ["Indian", "Chinese", "Italian"],
+  "priceRange": "₹₹",
+  "hasMenu": {
+    "@type": "Menu",
+    "name": "Royal Kitchen Food Menu"
+  }
+}
+</script>
+
+</body>
+</html>
